@@ -17,7 +17,7 @@ A &rarr; T(B) = A &#8605; B
 
 ## An ADT Monad
 
-The canonical example used through the first half of the talk is a `List`, i.e., a function from `A &rarr; T(A)` could be, for example, a function from an `A` to a `List` of `A`'s.
+The canonical example used through the first half of the talk is a `List`, i.e., a function from <code>A &rarr; T(A)</code> could be, for example, a function from an `A` to a `List` of `A`'s.
 
 Later she defines a function from `A` to <code>A + {&#8869;}</code>:
 <pre>

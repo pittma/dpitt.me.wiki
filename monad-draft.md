@@ -37,7 +37,7 @@ instance Monad Maybe where
   Nothing >>= _ = Nothing
 ```
 
-And now you can see how our ADT becomes `T`, and we can denote `f` as <code>f: A &#8605; A</code>.
+And now you can see how our ADT becomes `T`, and we _could_ denote `f` as <code>f: A &#8605; A</code>.
 
 ---
 1. [A Categorical View of Computational Effects](https://www.youtube.com/watch?v=6t6bsWVOIzs)

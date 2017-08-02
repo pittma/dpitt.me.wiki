@@ -10,7 +10,7 @@ A &rarr; T(A)
 
 _NB: There is another operation that comes with a monad, `extend`, but we'll skip that for now._
 
-She goes on to use the notation of <code>&#8771;</code> to denote a "program" which contains one of these lift operations, but we can elide the `T`:
+She goes on to use the notation of <code>&#8605;</code> to denote a "program" which contains one of these lift operations, but we can elide the `T`:
 <pre>
 A &rarr; T(B) = A &#8605; B
 </pre>
